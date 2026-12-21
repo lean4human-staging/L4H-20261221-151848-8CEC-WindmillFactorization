@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero blades and sizes below three are excluded. A single blade of size three is admissible and fails the arithmetic condition.",
+      "clause": "scope",
+      "conclusion": "An ordinary integer adjacency product exists exactly for one blade whose clique size is one modulo four.",
+      "definitions": "The optional vertex is the hub. Each pair selects a blade and a noncentral vertex. The factors are two simple undirected graphs.",
+      "dependencies": "Mathlib simple graphs, adjacency matrices and integer multiplication encode a common order of vertices without an extra existence assumption.",
+      "hypotheses": "Both lower bounds precede the equivalence. They govern matrix factorizability and the arithmetic classification together.",
+      "nonvacuity": "The single blade on five vertices is a complete graph. It meets both bounds and the arithmetic condition.",
+      "quantifiers": "All natural blade counts at least one and clique sizes at least three, using a common labeled vertex set.",
+      "scope_and_credit": "Akbari, Elahimanesh and Miraftab ask for all windmills. The cited Trureturing result supplies the complete classification.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3a5b516c25c5298d289d861e83a716831fbf4d4d19529a63ab58d82b65215472",
+  "repository": "lean4human-staging/L4H-20261221-151848-8CEC-WindmillFactorization",
+  "reviewer_operation": "site-review-7iGT0ZJSCh1urJ5GEcA-VqM2PxM68Bs6ZKU6gL85-x0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Akbari, Elahimanesh and Miraftab ask for all windmills. The cited Trureturing result supplies the complete classification. All natural blade counts at least one and clique sizes at least three, using a common labeled vertex set. An ordinary integer adjacency product exists exactly for one blade whose clique size is one modulo four. Zero blades and sizes below three are excluded. A single blade of size three is admissible and fails the arithmetic condition.",
+  "source_digest": "3796cc0f4e912f381cff8671b49fcde424e974043159a1a6b226f07a768201ae",
+  "target_id": "proposition"
+}
